@@ -1,0 +1,11 @@
+problems without design principles :
+maintainability
+readability
+bugs -> debugging is hard
+
+intro to solid principles :
+S -> single reponsibility principle SRP
+O -> open close OCP
+L -> LSP
+I -> ISP
+D -> DIP

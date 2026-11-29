@@ -1,0 +1,24 @@
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Next.js site
+web/node_modules/
+web/.next/
+web/out/
+web/next-env.d.ts
+web/*.tsbuildinfo
+
+# env / secrets
+.env
+.env.*
+!.env.example
+
+# compiled C++ binaries
+*.o
+*.out
+run
+lld/1 oops/oops1
+lld/3 Solid Principles/1_SRP/srp_voilated
+lld/3 Solid Principles/1_SRP/srp_used

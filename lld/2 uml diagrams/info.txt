@@ -1,0 +1,3 @@
+UML diagrams are 2 types  : structural and behavioral
+under structural -> class diagram
+under behavioral -> sequence diagram

@@ -1,0 +1,7 @@
+we will be learning oops in cpp as a starting point
+
+// try to write and learn everything
+
+# dont use AI
+# can create using AI but dont copy paste
+# do heavy hands on coding 
