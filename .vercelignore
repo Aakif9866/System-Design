@@ -1,0 +1,7 @@
+web/node_modules
+web/.next
+web/out
+.DS_Store
+lld/1 oops/oops1
+lld/3 Solid Principles/1_SRP/srp_voilated
+lld/3 Solid Principles/1_SRP/srp_used
