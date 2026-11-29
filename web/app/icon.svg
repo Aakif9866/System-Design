@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366f1"/><stop offset="0.5" stop-color="#a855f7"/><stop offset="1" stop-color="#ec4899"/>
+    </linearGradient>
+  </defs>
+  <!-- Klyro opposite-corner square -->
+  <path d="M20 0H64V44A20 20 0 0 1 44 64H0V20A20 20 0 0 1 20 0Z" fill="url(#g)"/>
+  <!-- radiation trefoil -->
+  <g fill="#fff">
+    <circle cx="32" cy="32" r="5.2"/>
+    <path d="M36.25 39.36 L43.50 51.92 A23 23 0 0 1 20.50 51.92 L27.75 39.36 A8.5 8.5 0 0 0 36.25 39.36 Z M23.50 32.00 L9.00 32.00 A23 23 0 0 1 20.50 12.08 L27.75 24.64 A8.5 8.5 0 0 0 23.50 32.00 Z M36.25 24.64 L43.50 12.08 A23 23 0 0 1 55.00 32.00 L40.50 32.00 A8.5 8.5 0 0 0 36.25 24.64 Z"/>
+  </g>
+</svg>

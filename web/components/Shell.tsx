@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState, ViewTransition, type ReactNode } from "react";
-import type { TopicMeta, Track } from "@/lib/content";
+import type { NavTopic, Track } from "@/lib/content";
 import { useDone } from "@/lib/store";
 import CommandPalette from "./CommandPalette";
 import Sidebar, { type TrackTab } from "./Sidebar";
@@ -14,7 +14,7 @@ const LINKS = [
   { href: "/dashboard/", label: "Dashboard" },
 ];
 
-export default function Shell({ topics, tracks, children }: { topics: TopicMeta[]; tracks: TrackTab[]; children: ReactNode }) {
+export default function Shell({ topics, tracks, children }: { topics: NavTopic[]; tracks: TrackTab[]; children: ReactNode }) {
   const [open, setOpen] = useState(false);
   const [paletteOpen, setPaletteOpen] = useState(false);
   const pathname = usePathname();

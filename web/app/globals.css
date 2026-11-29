@@ -94,7 +94,7 @@ button { font: inherit; color: inherit; }
 .top {
   position: sticky; top: 0; z-index: 30; display: flex; align-items: center; gap: 14px; height: 68px;
   padding: 0 16px; background: var(--header-bg);
-  backdrop-filter: saturate(160%) blur(14px); -webkit-backdrop-filter: saturate(160%) blur(14px); border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--border);
 }
 .brand { display: flex; align-items: center; gap: 10px; color: var(--heading); font-weight: 600; white-space: nowrap; }
 .brand:hover { text-decoration: none; }
@@ -323,6 +323,7 @@ html[data-vibe="minimal"] .grad-word { color: var(--heading); background: none; 
 
 /* ---------- labs ---------- */
 .viz-mount { margin: 4px 0 18px; }
+.viz-loading { min-height: 220px; }
 .viz { border: 1px solid color-mix(in srgb, var(--c) 35%, var(--border)); border-radius: 16px 0 16px 0; padding: 18px; background: var(--bg); }
 .viz-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
 .viz-head b { font: 700 12px var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--c); }
@@ -365,10 +366,10 @@ html[data-vibe="minimal"] .grad-word { color: var(--heading); background: none; 
 
 /* ---------- motion ---------- */
 @media (prefers-reduced-motion: no-preference) {
-  .reveal { opacity: 0; transform: translateY(8px); animation: rise 0.5s var(--ease-out) forwards; animation-delay: calc(var(--i, 0) * 40ms); }
-  @keyframes rise { to { opacity: 1; transform: none; } }
-  ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 0.22s; }
-  ::view-transition-group(.morph) { animation-duration: 0.42s; animation-timing-function: var(--ease-spring); }
+  .reveal { animation: rise 0.22s var(--ease-out) backwards; animation-delay: calc(min(var(--i, 0), 6) * 18ms); }
+  @keyframes rise { from { opacity: 0; transform: translateY(4px); } }
+  ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 0.12s; }
+  ::view-transition-group(.morph) { animation-duration: 0.28s; animation-timing-function: var(--ease-out); }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

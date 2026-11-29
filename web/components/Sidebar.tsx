@@ -2,12 +2,12 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import type { TopicMeta, Track } from "@/lib/content";
+import type { NavTopic, Track } from "@/lib/content";
 import { useDone } from "@/lib/store";
 
 export type TrackTab = { id: Track; short: string; name: string; tone: string; groups: string[] };
 
-export default function Sidebar({ topics, tracks }: { topics: TopicMeta[]; tracks: TrackTab[] }) {
+export default function Sidebar({ topics, tracks }: { topics: NavTopic[]; tracks: TrackTab[] }) {
   const pathname = usePathname();
   const done = useDone();
   const fromPath = tracks.find((t) => pathname.startsWith(`/${t.id}/`))?.id ?? "lld";

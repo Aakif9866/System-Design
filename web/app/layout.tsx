@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, JetBrains_Mono } from "next/font/google";
 import Shell from "@/components/Shell";
-import { allTopics, groupsOf, meta, TRACK_IDS, TRACKS } from "@/lib/content";
+import { allTopics, groupsOf, navMeta, TRACK_IDS, TRACKS } from "@/lib/content";
 import "./globals.css";
 
 const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
@@ -23,7 +23,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
       <body>
-        <Shell topics={allTopics().map(meta)} tracks={tracks}>{children}</Shell>
+        <Shell topics={allTopics().map(navMeta)} tracks={tracks}>{children}</Shell>
       </body>
     </html>
   );

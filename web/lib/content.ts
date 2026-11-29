@@ -84,6 +84,10 @@ export function allTopics(): Topic[] {
 
 export const meta = ({ md, code, file, codeFile, ...m }: Topic): TopicMeta => m; // light version for client components
 
+// Minimal shape for the sidebar/header, which render on every page (keeps every page's payload small)
+export type NavTopic = Pick<TopicMeta, "id" | "track" | "num" | "title" | "group" | "tone" | "href">;
+export const navMeta = ({ id, track, num, title, group, tone, href }: Topic): NavTopic => ({ id, track, num, title, group, tone, href });
+
 export const topicsOf = (track: Track) => allTopics().filter((t) => t.track === track);
 
 // Groups in order: explicit groupOrder if the track has one, else order of first appearance (by topic number).
